@@ -26,6 +26,12 @@ If you manage dashboard resources in YAML, add the JavaScript module shown in th
 
 Tap the card to open the selected player's controls. Bar and Lock screen show Play or Pause only when the player supports that action. A progress bar appears when the player reports both duration and position.
 
+## Fit the cards to a dashboard
+
+For two columns that finish level at widths of 336 px or more per card, stack Lock screen above Bar in one column and Poster above StandBy in the other. Use equal column widths and row gaps. At 360 px wide each stack is 540 px tall plus the gap. In a Grid card, turn off **Render cards as squares** so shorter layouts can use their own height.
+
+The cards adapt to the width of their column. At 230 px or less, Bar and StandBy move the title below the artwork. At 122 px or less, Bar gives the playback button priority over artwork. Poster centers the artwork and crops it to fill the frame.
+
 ## Choose a player
 
 Leave **Media player** blank to follow a playing or paused speaker with a track title. The card considers Music Assistant players and entities with the speaker device class. It skips TVs and TV inputs. Playing takes priority over paused, followed by Music Assistant, then group leaders, then the most recently changed player. When nothing qualifies, the card shows “Nothing playing”.
