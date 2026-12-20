@@ -454,9 +454,9 @@ if (!customElements.get(type)) {
   window.customCards ??= [];
   window.customCards.push({
     type,
-    name: "Merritt Media Player",
+    name: "Merritt Home · Media Player",
     description: "Follow the active speaker or choose a media player.",
     preview: true,
-    documentationURL: "https://github.com/benwmerritt/merritt-media-player-card",
+    documentationURL: "https://github.com/benwmerritt/merritt-home#media-player",
   });
 }
