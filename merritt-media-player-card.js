@@ -192,6 +192,7 @@ template.innerHTML = `
       min-height: max(84px, var(--unit));
       padding-top: var(--gap);
     }
+    .bar:has(.progress[hidden]) { padding-bottom: var(--gap); }
     .bar .cover { --mdc-icon-size: 24px; }
     .bar .title { font-size: 17px; font-weight: 600; }
     .bar .artist { font-size: 14px; }
@@ -262,6 +263,10 @@ template.innerHTML = `
         row-gap: var(--gap);
       }
       .bar { min-height: 124px; }
+      .bar:has(.progress[hidden]) {
+        grid-template-rows: 44px auto;
+        align-content: center;
+      }
       .bar .meta { grid-column: 1 / -1; }
       .bar .play { grid-area: source; justify-self: end; }
       .standby .source { align-self: center; justify-self: end; }
